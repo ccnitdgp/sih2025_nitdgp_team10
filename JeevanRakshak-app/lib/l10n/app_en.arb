@@ -1,0 +1,12 @@
+{
+  "appTitle": "Jeevan Rakshak",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "dashboard": "Dashboard",
+  "prescriptions": "Prescriptions",
+  "labReports": "Lab Reports",
+  "profile": "Profile",
+  "login": "Login",
+  "welcome": "Welcome back!"
+}
